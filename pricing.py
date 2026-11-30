@@ -24,7 +24,7 @@ never priced.
 site shows only the rates of models that a page's sessions used.
 """
 
-AS_OF = "2026-11-19"
+AS_OF = "2026-11-30"
 
 # Anthropic: platform.claude.com/docs (standard rates).
 # OpenAI: developers.openai.com/api/docs/pricing (standard short-context rates).
@@ -72,8 +72,19 @@ PRICES = {
                          ( 0.80,  4.00, 0.080,  1.00,  1.60),
     "gpt-6.2-astra":   ( 8.00, 40.00, 0.400, 10.00, None),
     "gpt-6-astra":     (10.00, 50.00, 1.000, 12.50, None),
+    "gpt-6.2-astra-law":
+                         ( 8.00, 40.00, 0.400, 10.00, None),
+    "gpt-6-astra-law": (10.00, 50.00, 1.000,  None,  None),
+    "gpt-6.2-astra-healthcare":
+                         ( 8.00, 40.00, 0.400, 10.00, None),
+    "gpt-6-astra-healthcare":
+                         (10.00, 50.00, 1.000,  None,  None),
     "gpt-6.2-sol":     ( 2.00, 10.00, 0.100,  2.50, None),
+    "gpt-6.2-sol-healthcare":
+                         ( 2.00, 10.00, 0.100,  2.50, None),
     "gpt-6.1-sol":     ( 2.00, 10.00, 0.100,  2.50, None),
+    "gpt-6.1-sol-healthcare":
+                         ( 2.00, 10.00, 0.100,  None,  None),
     "gpt-6-sol":       ( 2.00, 10.00, 0.200,  2.50, None),
     "gpt-6-luna":      ( 0.10,  0.50, 0.010,  0.125, None),
     "gpt-5.6":         ( 4.00, 20.00, 0.400,  5.00, None),
@@ -81,9 +92,12 @@ PRICES = {
     "gpt-6.1-terra":   ( 1.00,  5.00, 0.050,  1.25, None),
     "gpt-5.6-terra":   ( 2.00, 12.00, 0.200,  2.50, None),
     "gpt-5.6-luna":    ( 0.20,  1.20, 0.020,  0.25, None),
+    "gpt-6-cyber":     (20.00, 100.00, 2.000, 25.00, None),
     "gpt-5.6-cyber":   (12.50, 75.00, 1.250, 15.625,  None),
     "gpt-5.5-pro":     (30.00, 180.00,  None,  None,  None),
     "gpt-5.5":         ( 5.00, 30.00, 0.500,  None,  None),
+    "gpt-5.5-cyber-preview":
+                         (12.50, 75.00, 1.250,  None,  None),
     "gpt-5.5-cyber":   (12.50, 75.00, 1.250,  None,  None),
     "gpt-5.4-pro":     (30.00, 180.00,  None,  None,  None),
     "gpt-5.4":         ( 2.50, 15.00, 0.250,  None,  None),
@@ -99,7 +113,10 @@ PRICES = {
     "gpt-5-nano":      ( 0.05,  0.40, 0.005,  None,  None),
     "gpt-5-search-api":( 1.25, 10.00, 0.125,  None,  None),
     "chat-latest":     ( 5.00, 30.00, 0.500,  None,  None),
+    "gpt-6-rosalind":  (10.00, 50.00, 1.000, 12.50, None),
     "gpt-rosalind-research":
+                         ( 5.00, 25.00, 0.500,  None,  None),
+    "gpt-rosalind-discovery":
                          ( 5.00, 25.00, 0.500,  None,  None),
     "gpt-4.1":         ( 2.00,  8.00, 0.500,  None,  None),
     "gpt-4.1-mini":    ( 0.40,  1.60, 0.100,  None,  None),
