@@ -28,6 +28,9 @@ AS_OF = "2026-12-07"
 
 # Anthropic: platform.claude.com/docs (standard rates).
 # OpenAI: developers.openai.com/api/docs/pricing (standard short-context rates).
+# OpenAI routes the unsuffixed gpt-5.6 alias to GPT-5.6 Sol.
+_GPT_5_6_SOL_RATES = (5.00, 30.00, 0.500, 6.25, None)
+
 PRICES = {
     "claude-fable-5-2":( 8.00, 40.00, 0.200, 10.00, 16.00),
     "claude-fable-5-1":(10.00, 50.00, 0.250, 12.50, 20.00),
@@ -87,8 +90,8 @@ PRICES = {
                          ( 2.00, 10.00, 0.100,  None,  None),
     "gpt-6-sol":       ( 2.00, 10.00, 0.200,  2.50, None),
     "gpt-6-luna":      ( 0.10,  0.50, 0.010,  0.125, None),
-    "gpt-5.6":         ( 4.00, 20.00, 0.400,  5.00, None),
-    "gpt-5.6-sol":     ( 5.00, 30.00, 0.500,  6.25, None),
+    "gpt-5.6":         _GPT_5_6_SOL_RATES,
+    "gpt-5.6-sol":     _GPT_5_6_SOL_RATES,
     "gpt-6.1-terra":   ( 1.00,  5.00, 0.050,  1.25, None),
     "gpt-5.6-terra":   ( 2.00, 12.00, 0.200,  2.50, None),
     "gpt-5.6-luna":    ( 0.20,  1.20, 0.020,  0.25, None),

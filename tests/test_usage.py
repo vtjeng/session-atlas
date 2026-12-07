@@ -96,13 +96,13 @@ class UsageSeriesTests(unittest.TestCase):
         # the busiest day is the 29-minute example-project day at index 3.
         self.assertEqual(window["streak"], 1)
         self.assertEqual(window["busy"], 3)
-        # Tile details for the fixture site: $3.02 over 0.55 active hours is
-        # $5.50 an hour; over four inputs it is $0.76 each; 2.3M cache reads
+        # Tile details for the fixture site: $3.30 over 0.55 active hours is
+        # $6.01 an hour; over four inputs it is $0.83 each; 2.3M cache reads
         # out of 2.488M prompt tokens is a 92% hit rate; 62.5k output tokens
         # over four inputs is 15.6k each; the one-day streak names its day.
         details = _tile_details(series, window)
-        self.assertEqual(details["active"], "<b>$5.50</b> per active hour")
-        self.assertEqual(details["inputs"], "<b>$0.76</b> per input")
+        self.assertEqual(details["active"], "<b>$6.01</b> per active hour")
+        self.assertEqual(details["inputs"], "<b>$0.83</b> per input")
         self.assertEqual(details["cost"], "<b>92%</b> cache hit rate")
         self.assertEqual(details["tok"], "<b>15.6k</b> per input")
         self.assertEqual(details["sessions"], "<b>1.3</b> inputs per session")
@@ -230,7 +230,7 @@ class UsageSeriesTests(unittest.TestCase):
         self.assertNotIn('class="usage"', project_page)
         self.assertIn('data-k="streak"', project_page)
         self.assertIn("busiest day", project_page)
-        self.assertIn("<b>$5.88</b> per active hour", project_page)
+        self.assertIn("<b>$6.46</b> per active hour", project_page)
         # The index spans two active days, so it gets the explorer.
         self.assertIn('<section class="usage" id="usage">', index_page)
         self.assertIn('id="usageData">{"first":', index_page)
