@@ -18,6 +18,15 @@ def _assistant(ts, mid, model, usage):
 
 
 class AccountingTests(unittest.TestCase):
+    def test_gpt_5_6_alias_and_sol_have_the_same_estimated_cost(self):
+        tokens = {"in": 1000, "out": 2000, "cr": 3000, "cc": 4000}
+        alias = pricing.cost_breakdown({"gpt-5.6": tokens})
+        sol = pricing.cost_breakdown({"gpt-5.6-sol": tokens})
+
+        self.assertEqual(alias, sol)
+        self.assertGreater(sol[1], 0)
+        self.assertEqual(sol[2], [])
+
     def test_project_slugs_are_safe_stable_and_order_independent(self):
         # The matching basenames exercise path-derived suffixes. The root and
         # punctuation-heavy paths exercise empty and unsafe basename handling.
