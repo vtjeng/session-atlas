@@ -24,7 +24,7 @@ never priced.
 site shows only the rates of models that a page's sessions used.
 """
 
-AS_OF = "2026-11-30"
+AS_OF = "2026-12-07"
 
 # Anthropic: platform.claude.com/docs (standard rates).
 # OpenAI: developers.openai.com/api/docs/pricing (standard short-context rates).
@@ -88,7 +88,7 @@ PRICES = {
     "gpt-6-sol":       ( 2.00, 10.00, 0.200,  2.50, None),
     "gpt-6-luna":      ( 0.10,  0.50, 0.010,  0.125, None),
     "gpt-5.6":         ( 4.00, 20.00, 0.400,  5.00, None),
-    "gpt-5.6-sol":     ( 4.00, 20.00, 0.400,  5.00, None),
+    "gpt-5.6-sol":     ( 5.00, 30.00, 0.500,  6.25, None),
     "gpt-6.1-terra":   ( 1.00,  5.00, 0.050,  1.25, None),
     "gpt-5.6-terra":   ( 2.00, 12.00, 0.200,  2.50, None),
     "gpt-5.6-luna":    ( 0.20,  1.20, 0.020,  0.25, None),
