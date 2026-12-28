@@ -24,7 +24,7 @@ never priced.
 site shows only the rates of models that a page's sessions used.
 """
 
-AS_OF = "2026-12-14"
+AS_OF = "2026-12-28"
 
 # Anthropic: platform.claude.com/docs (standard rates).
 # OpenAI: developers.openai.com/api/docs/pricing (standard short-context rates).
@@ -40,6 +40,7 @@ PRICES = {
     "claude-mythos-5-1":
                          (10.00, 50.00, 0.250, 12.50, 20.00),
     "claude-mythos-5": (10.00, 50.00, 1.000, 12.50, 20.00),
+    "claude-opus-5-6": ( 4.00, 20.00, 0.200,  5.00,  8.00),
     "claude-opus-5-5": ( 4.00, 20.00, 0.200,  5.00,  8.00),
     "claude-opus-5":   ( 5.00, 25.00, 0.500,  6.25, 10.00),
     "claude-opus-4-8": ( 5.00, 25.00, 0.500,  6.25, 10.00),
@@ -54,6 +55,7 @@ PRICES = {
     "claude-opus-4-0": (15.00, 75.00, 1.500, 18.75, 30.00),
     "claude-opus-4-20250514":
                          (15.00, 75.00, 1.500, 18.75, 30.00),
+    "claude-sonnet-5-6":(2.00, 10.00, 0.100,  2.50,  4.00),
     "claude-sonnet-5-5":(2.00, 10.00, 0.100,  2.50,  4.00),
     "claude-sonnet-5": ( 2.00, 10.00, 0.200,  2.50,  4.00),
     "claude-sonnet-4-6":
